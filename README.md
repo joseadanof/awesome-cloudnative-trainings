@@ -195,6 +195,10 @@ And, after 3 years we got more than 1.7k stars
 ###### **Aqua Cloud Native Academy**
 * Shift Left DevOps - [Training](https://www.aquasec.com/cloud-native-academy/devsecops/shift-left-devops/)
 
+###### **Agent Shadow Brain & Omni Skills Forge**
+* [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense - [GitHub](https://github.com/theihtisham/agent-shadow-brain)
+* [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update - [GitHub](https://github.com/theihtisham/omni-skills-forge)
+
 ## Contributions
 Open to suggestions, enhancements and collaborations, open a PR and make your contributions.
 
