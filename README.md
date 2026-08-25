@@ -138,6 +138,9 @@ And, after 3 years we got more than 1.7k stars
 ###### **ControlPlane**
 * Kubernetes Labs - [Online Training](https://control-plane.io/training)
 
+###### **DevOps Daily**
+* Kubernetes and Docker Terminal Simulators - [Interactive Practice](https://devops-daily.com/games)
+
 ###### **RedHat Developer**
 * Cloud Native Tutorials - [Training](https://redhat-scholars.github.io/cloudnative-tutorials/index.html)
 ###### **FreeCodeCamp**
